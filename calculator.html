@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calculator | Natnael Birhan</title>
+
+    <!-- CSS FILE IN THE SAME FOLDER -->
+    <link rel="stylesheet" href="calculator.css">
+
+    <!-- JAVASCRIPT FILE IN THE SAME FOLDER -->
+    <script src="calculator.js" defer></script>
+</head>
+
+<body>
+
+    <header class="top-header">
+
+        <!-- BACK TO MAIN PORTFOLIO -->
+        <a href="index.html" class="back-link">
+            ← Back to Portfolio
+        </a>
+
+        <a href="index.html" class="logo">
+            NB<span>.</span>
+        </a>
+
+    </header>
+
+    <main class="main-container">
+
+        <section class="intro">
+            <p class="small-title">MY PROJECT</p>
+
+            <h1>Calculator <span>Application</span></h1>
+
+            <p>
+                A modern and responsive calculator built with
+                HTML, CSS, and JavaScript.
+            </p>
+
+            <div class="technology">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+        </section>
+
+        <!-- CALCULATOR -->
+        <section class="calculator-section">
+
+            <div class="calculator">
+
+                <div class="display-area">
+
+                    <div id="previousDisplay" class="previous-display"></div>
+
+                    <input
+                        type="text"
+                        id="display"
+                        placeholder="0"
+                        readonly
+                        aria-label="Calculator display"
+                    >
+
+                </div>
+
+                <div class="buttons">
+
+                    <button class="utility" onclick="clearDisplay()">AC</button>
+                    <button class="utility" onclick="deleteLast()">DEL</button>
+                    <button class="utility" onclick="appendValue('%')">%</button>
+                    <button class="operator" onclick="appendValue('/')">÷</button>
+
+                    <button onclick="appendValue('7')">7</button>
+                    <button onclick="appendValue('8')">8</button>
+                    <button onclick="appendValue('9')">9</button>
+                    <button class="operator" onclick="appendValue('*')">×</button>
+
+                    <button onclick="appendValue('4')">4</button>
+                    <button onclick="appendValue('5')">5</button>
+                    <button onclick="appendValue('6')">6</button>
+                    <button class="operator" onclick="appendValue('-')">−</button>
+
+                    <button onclick="appendValue('1')">1</button>
+                    <button onclick="appendValue('2')">2</button>
+                    <button onclick="appendValue('3')">3</button>
+                    <button class="operator" onclick="appendValue('+')">+</button>
+
+                    <button class="zero" onclick="appendValue('0')">0</button>
+                    <button onclick="appendValue('.')">.</button>
+                    <button class="equal" onclick="calculate()">=</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECT DESCRIPTION -->
+        <section class="project-description">
+
+            <h2>About This Project</h2>
+
+            <p>
+                This calculator demonstrates JavaScript functions,
+                DOM manipulation, event handling, and mathematical
+                operations.
+            </p>
+
+            <h3>Features</h3>
+
+            <ul>
+                <li>Addition and subtraction</li>
+                <li>Multiplication and division</li>
+                <li>Percentage calculations</li>
+                <li>Clear and delete buttons</li>
+                <li>Keyboard support</li>
+                <li>Responsive design</li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            © <span id="year"></span> Natnael Birhan.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>

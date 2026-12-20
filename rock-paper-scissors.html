@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors | Natnael Birhan</title>
+
+    <link rel="stylesheet" href="rock-paper-scissors.css">
+    <script src="rock-paper-scissors.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <a href="../index.html" class="back-link">← Back to Portfolio</a>
+        <a href="../index.html" class="logo">NB<span>.</span></a>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <p class="subtitle">MY PROJECT</p>
+            <h1>Rock Paper <span>Scissors</span></h1>
+            <p>Play against the computer and see who wins!</p>
+        </section>
+
+        <section class="game-card">
+
+            <div class="score-board">
+                <div class="score">
+                    <h3>You</h3>
+                    <p id="user-score">0</p>
+                </div>
+
+                <div class="score">
+                    <h3>Computer</h3>
+                    <p id="computer-score">0</p>
+                </div>
+            </div>
+
+            <div class="choices">
+
+                <div class="choice-box">
+                    <h3>Your Choice</h3>
+                    <div id="user-choice" class="choice-icon">❔</div>
+                </div>
+
+                <div class="vs">VS</div>
+
+                <div class="choice-box">
+                    <h3>Computer Choice</h3>
+                    <div id="computer-choice" class="choice-icon">❔</div>
+                </div>
+
+            </div>
+
+            <h2 id="result" class="result">Make Your Choice!</h2>
+
+            <p class="choose-text">Choose your move:</p>
+
+            <div class="buttons">
+                <button onclick="playGame('rock')" class="choice-button">
+                    ✊ <span>Rock</span>
+                </button>
+
+                <button onclick="playGame('paper')" class="choice-button">
+                    ✋ <span>Paper</span>
+                </button>
+
+                <button onclick="playGame('scissors')" class="choice-button">
+                    ✌️ <span>Scissors</span>
+                </button>
+            </div>
+
+            <button onclick="resetGame()" class="reset-button">
+                Reset Game
+            </button>
+
+        </section>
+
+        <section class="rules">
+            <h2>How to Play</h2>
+            <ul>
+                <li>Rock beats Scissors.</li>
+                <li>Scissors beats Paper.</li>
+                <li>Paper beats Rock.</li>
+                <li>Same choices result in a draw.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Natnael Birhan. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
